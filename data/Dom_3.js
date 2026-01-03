@@ -1,0 +1,1 @@
+var json_Dom_3 = {"type":"FeatureCollection","name":"Dom_3","crs":{"type":"name","properties":{"name":"urn:ogc:def:crs:OGC:1.3:CRS84"}},"features":[{"type":"Feature","properties":{"fid":"1","Moja wieś: ":"Zbijów Duży"},"geometry":{"type":"Point","coordinates":[20.9900324,51.1759732]}}]}
